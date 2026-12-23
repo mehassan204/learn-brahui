@@ -1,0 +1,6 @@
+{
+  "name": "Brahui Learn",
+  "description": "Master the Brahui language with interactive lessons, grammar guides, vocabulary builder, flashcards, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
